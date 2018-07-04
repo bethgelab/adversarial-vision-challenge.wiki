@@ -2,8 +2,8 @@
 
 | Name        | Git URI           | GPU  |
 | ------------- |:-------------:| -----:|
-| ResNet18 TensorFlow Model | https://gitlab.crowdai.org/bveliqi/resnet18-baseline-model | True |
-| ResNet18 Frozen Noise TensorFlow Model | https://gitlab.crowdai.org/jonasrauber/resnet18-frozen-noise-baseline-model | True |
+| ResNet18 TensorFlow Model | https://gitlab.crowdai.org/adversarial-vision-challenge/resnet18_model_baseline | True |
+| ResNet18 Frozen Noise TensorFlow Model | https://gitlab.crowdai.org/adversarial-vision-challenge/resnet18_frozen_noise_model_baseline | True |
 
 
 **Untargeted Attacks:**
