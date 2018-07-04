@@ -1,4 +1,4 @@
-**Untargeted Attacks:**
+**Models:**
 
 | Name        | Git URI           | GPU  |
 | ------------- |:-------------:| -----:|
