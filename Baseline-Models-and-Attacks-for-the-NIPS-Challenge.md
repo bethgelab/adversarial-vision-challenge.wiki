@@ -1,0 +1,30 @@
+**Untargeted Attacks:**
+
+| Name        | Git URI           | GPU  |
+| ------------- |:-------------:| -----:|
+| ResNet18 TensorFlow Model | https://gitlab.crowdai.org/bveliqi/resnet18-baseline-model | True |
+| ResNet18 Frozen Noise TensorFlow Model | https://gitlab.crowdai.org/jonasrauber/resnet18-frozen-noise-baseline-model | True |
+
+
+**Untargeted Attacks:**
+
+
+| Name        | Git URI           | GPU  |
+| ------------- |:-------------:| -----:|
+| Additive Gausian Noise Untargeted Attack | https://gitlab.crowdai.org/adversarial-vision-challenge/gaussian_untargeted_attack_baseline | False |
+| Salt'n'Pepper Noise Untargeted Attack | https://gitlab.crowdai.org/adversarial-vision-challenge/saltnpepper_untargeted_attack_baseline | False |
+| Boundary Untargeted Attack | https://gitlab.crowdai.org/adversarial-vision-challenge/boundary-untargeted-attack-baseline | False |
+| Transfer Untargeted Attack | https://gitlab.crowdai.org/adversarial-vision-challenge/transfer_untargeted_attack_baseline | True |
+Iterative Transfer Untargeted Attack | https://gitlab.crowdai.org/adversarial-vision-challenge/iterative_transfer_untargeted_attack_baseline | True |
+
+
+
+
+**Targeted Attacks:**
+
+| Name        | Git URI           | GPU  |
+| ------------- |:-------------:| -----:|
+| Interpolation Targeted Attack | https://gitlab.crowdai.org/adversarial-vision-challenge/interpolation_targeted_attack_baseline | False |
+| Pointwise Targeted Attack | https://gitlab.crowdai.org/adversarial-vision-challenge/pointwise_targeted_attack_baseline | False |
+| Boundary Targeted Attack | https://gitlab.crowdai.org/adversarial-vision-challenge/boundary_targeted_attack_baseline | False |
+| Iterative Targeted Transfer Attack | https://gitlab.crowdai.org/adversarial-vision-challenge/iterative_transfer_targeted_attack_baseline | True |
