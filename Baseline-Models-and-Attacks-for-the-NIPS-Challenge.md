@@ -24,7 +24,7 @@ Iterative Transfer Untargeted Attack | https://gitlab.crowdai.org/adversarial-vi
 
 | Name        | Git URI           | GPU  | SUBMIT |
 | ------------- |:-------------:| -----:| -----:|
-| Interpolation Targeted Attack | https://gitlab.crowdai.org/adversarial-vision-challenge/interpolation_targeted_attack_baseline | False | ☑️ |
-| Pointwise Targeted Attack | https://gitlab.crowdai.org/adversarial-vision-challenge/pointwise_targeted_attack_baseline | False | ☑️ |
+| Interpolation Targeted Attack | https://gitlab.crowdai.org/adversarial-vision-challenge/interpolation_targeted_attack_baseline | False | ✅  |
+| Pointwise Targeted Attack | https://gitlab.crowdai.org/adversarial-vision-challenge/pointwise_targeted_attack_baseline | False | ❌ |
 | Boundary Targeted Attack | https://gitlab.crowdai.org/adversarial-vision-challenge/boundary_targeted_attack_baseline | False | ☑️ |
 | Iterative Targeted Transfer Attack | https://gitlab.crowdai.org/adversarial-vision-challenge/iterative_transfer_targeted_attack_baseline | True | ☑️ |
