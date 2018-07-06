@@ -15,7 +15,7 @@
 | Salt'n'Pepper Noise Untargeted Attack | https://gitlab.crowdai.org/adversarial-vision-challenge/saltnpepper_untargeted_attack_baseline | False | ❌ |
 | Boundary Untargeted Attack | https://gitlab.crowdai.org/adversarial-vision-challenge/boundary-untargeted-attack-baseline | False | ❌ |
 | Transfer Untargeted Attack | https://gitlab.crowdai.org/adversarial-vision-challenge/transfer_untargeted_attack_baseline | True | ✅ |
-Iterative Transfer Untargeted Attack | https://gitlab.crowdai.org/adversarial-vision-challenge/iterative_transfer_untargeted_attack_baseline | True | ☑️ |
+Iterative Transfer Untargeted Attack | https://gitlab.crowdai.org/adversarial-vision-challenge/iterative_transfer_untargeted_attack_baseline | True | ✅  |
 
 
 
