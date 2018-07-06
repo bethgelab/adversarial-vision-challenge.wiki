@@ -11,7 +11,7 @@
 
 | Name        | Git URI           | GPU  | SUBMIT |
 | ------------- |:-------------:| -----:| -----:|
-| Additive Gausian Noise Untargeted Attack | https://gitlab.crowdai.org/adversarial-vision-challenge/gaussian_untargeted_attack_baseline | False | <ul><li>- [ ] </li></ul> |
+| Additive Gausian Noise Untargeted Attack | https://gitlab.crowdai.org/adversarial-vision-challenge/gaussian_untargeted_attack_baseline | False | <ul><li>- [x] </li></ul> |
 | Salt'n'Pepper Noise Untargeted Attack | https://gitlab.crowdai.org/adversarial-vision-challenge/saltnpepper_untargeted_attack_baseline | False | <ul><li>- [ ] </li></ul> |
 | Boundary Untargeted Attack | https://gitlab.crowdai.org/adversarial-vision-challenge/boundary-untargeted-attack-baseline | False | <ul><li>- [ ] </li></ul> |
 | Transfer Untargeted Attack | https://gitlab.crowdai.org/adversarial-vision-challenge/transfer_untargeted_attack_baseline | True | <ul><li>- [ ] </li></ul> |
